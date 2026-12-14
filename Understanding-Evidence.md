@@ -23,4 +23,4 @@ Read [Troubleshooting](Troubleshooting) for stale evidence and recovery.
 
 ---
 
-[Wiki home](Home) · [Demo](https://nicolasyusim.github.io/better-codebase/) · [Release notes](https://github.com/NicolasYusim/better-codebase/releases/tag/v0.3.2)
+[Wiki home](Home) · [Demo](https://nicolasyusim.github.io/better-codebase/) · [Release notes](https://github.com/NicolasYusim/better-codebase/releases/tag/v0.3.3)
